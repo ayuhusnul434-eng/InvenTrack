@@ -76,3 +76,5 @@ error_log('Pembaruan ruangan gagal: ' . mysqli_stmt_error($stmt));
 mysqli_stmt_close($stmt);
 header('Location: edit_room.php?id=' . $id . '&error=save_failed');
 exit;
+
+?>

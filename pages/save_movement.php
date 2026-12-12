@@ -107,3 +107,5 @@ try {
     header('Location: movements.php?error=' . $error);
     exit;
 }
+
+?>

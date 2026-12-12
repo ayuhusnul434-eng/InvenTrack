@@ -19,3 +19,5 @@ if ($_SESSION['role'] !== $required_role) {
     header('Location: ' . $base_path . '/pages/' . $destination);
     exit;
 }
+
+?>

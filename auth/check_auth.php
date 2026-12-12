@@ -11,3 +11,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && !csrf_token_is_valid()) {
     http_response_code(403);
     exit('Permintaan tidak valid atau sesi formulir telah berakhir. Silakan kembali dan muat ulang halaman.');
 }
+
+?>

@@ -100,3 +100,5 @@ try {
     header('Location: items.php?error=delete_failed');
     exit;
 }
+
+?>

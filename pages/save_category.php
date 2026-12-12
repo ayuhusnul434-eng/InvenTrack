@@ -59,3 +59,5 @@ error_log('Penyimpanan kategori gagal: ' . mysqli_stmt_error($stmt));
 mysqli_stmt_close($stmt);
 header('Location: add_category.php?error=save_failed');
 exit;
+
+?>

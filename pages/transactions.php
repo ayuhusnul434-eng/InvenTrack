@@ -33,6 +33,7 @@ if (!$query_transactions || !$query_total || !$query_masuk || !$query_keluar) {
 $total_transactions = mysqli_fetch_assoc($query_total)['total'];
 $total_masuk = mysqli_fetch_assoc($query_masuk)['total'];
 $total_keluar = mysqli_fetch_assoc($query_keluar)['total'];
+
 ?>
 
 <!DOCTYPE html>

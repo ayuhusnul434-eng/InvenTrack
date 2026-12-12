@@ -9,7 +9,9 @@ if (isset($_SESSION['user_id'])) {
 
 $error = isset($_GET['error']) && in_array($_GET['error'], ['invalid', 'failed'], true);
 $registered = ($_GET['success'] ?? '') === 'registered';
+
 ?>
+
 <!DOCTYPE html>
 <html lang="id">
 <head>

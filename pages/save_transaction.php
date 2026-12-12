@@ -152,3 +152,5 @@ try {
     header('Location: add_transaction.php?error=' . $error);
     exit;
 }
+
+?>

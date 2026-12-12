@@ -18,3 +18,5 @@ function csrf_token_is_valid(): bool
         && isset($_SESSION['csrf_token'])
         && hash_equals($_SESSION['csrf_token'], $submitted_token);
 }
+
+?>

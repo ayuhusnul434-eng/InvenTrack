@@ -95,3 +95,5 @@ try {
     header('Location: conditions.php?error=save_failed');
     exit;
 }
+
+?>

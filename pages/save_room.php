@@ -55,3 +55,5 @@ error_log('Penyimpanan ruangan gagal: ' . mysqli_stmt_error($stmt));
 mysqli_stmt_close($stmt);
 header('Location: add_room.php?error=save_failed');
 exit;
+
+?>

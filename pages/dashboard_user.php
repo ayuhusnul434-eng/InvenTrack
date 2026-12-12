@@ -26,7 +26,9 @@ if (!$query_summary) {
 $summary = mysqli_fetch_assoc($query_summary);
 $condition_data = [(int) $summary['good_items'], (int) $summary['minor_items'], (int) $summary['major_items']];
 $status_data = [(int) $summary['active_items'], (int) $summary['inactive_items']];
+
 ?>
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
